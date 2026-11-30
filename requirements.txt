@@ -1,0 +1,11 @@
+torch>=2.1.0
+torchvision>=0.16.0
+pytorch-lightning>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+# Optional (only for direct USB serial printer control or camera_server.py):
+# pyserial>=3.5
+# flask>=3.0.0
